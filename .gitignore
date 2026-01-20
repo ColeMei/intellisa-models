@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# ==============================================================================
+# IntelliSA-Models Specific
+# ==============================================================================
+
+# Detailed documentation (keep local only)
+docs/
+
+# Training datasets
+data/
+!data/.gitkeep
+
+# Trained model weights
+models/
+!models/.gitkeep
+
+# Training results and logs
+results/
+logs/
+local/
+!results/.gitkeep
+!logs/.gitkeep
+
+# ML frameworks
+wandb/
+checkpoints/
+*.ckpt
+*.pth
+*.bin
+*.safetensors
+
+# HPC/SLURM outputs
+slurm-*.out
+slurm-*.err
+*.out
+*.err
+
+# HPC sync scripts (local only)
+hpc_sync_*.sh
